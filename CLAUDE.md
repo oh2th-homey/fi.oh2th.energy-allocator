@@ -2,8 +2,7 @@
 
 ## Status
 
-**Implementation in progress.** v1 scaffold is built and passes
-`homey app validate` at `publish` level. Not yet run on hardware.
+**Released.** v1.0.1.
 
 ## App identity
 
